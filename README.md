@@ -8,7 +8,7 @@
 |---|---|---|
 | Dustin Baglow | 254327902 |  Bölüm 1 – Veri, ön işleme ve veri sızıntısı |
 | Özlem Bideci  | 264329017 |  Bölüm 2 – Sınıflandırma ve dürüst model değerlendirme |
-| Faruk Ramazan Aktağ | [no] | Bölüm 3 – Veri küpü ve birliktelik analizi |
+| Faruk Ramazan Aktağ | 254327024 | Bölüm 3 – Veri küpü ve birliktelik analizi |
 
 **Grup adı:** Gelir tahmini ve adillik 
 **Grup tipi:** 3 kişi 
